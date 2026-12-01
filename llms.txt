@@ -1,48 +1,20 @@
-# Juhi Chavda: AEO, SEO, websites & custom ERP
+# Juhi Chavda Beauty Studio
 
-> Juhi Chavda is an Ahmedabad-based marketer who helps startups, MSMEs and founders worldwide get found on Google and named in AI answers (ChatGPT, Gemini, Perplexity, Google AI Overviews), and builds the websites, custom tools and ERP systems behind that growth.
+> A ladies only beauty studio in Ahmedabad. Bridal and party makeup, facials, hair, threading, waxing, nails and mehndi. Visit the studio or book a home visit on WhatsApp.
 
-Services: AEO (answer engine optimisation), SEO, GEO, international and local SEO, website design and development, brand design, custom tools and AI automation, custom ERP for MSMEs, CRM and WhatsApp automation, performance ads, guerrilla marketing and personal branding. Free AI visibility audits are available via the contact form.
-
-## Main
-
-- [Home](https://juhichavda.com/): services, process, pricing models, FAQ and contact
-- [All free tools](https://juhichavda.com/tools/): list of free calculators and generators
+Juhi Chavda Beauty Studio is a ladies only beauty parlour in Ahmedabad, Gujarat, India. Clients can visit the studio or book a home visit anywhere in Ahmedabad. Bookings and price quotes are handled on WhatsApp (+91 79844 97970). Email: hello@juhichavda.com.
 
 ## Services
 
-- [AEO Services in India: Get Recommended by ChatGPT & Gemini](https://juhichavda.com/services/aeo-services/): AEO (answer engine optimization) services for startups and MSMEs in India and worldwide. Get named by ChatGPT, Gemini, Perplexity and Google AI Overviews.
-- [Custom ERP Software Development in India for MSMEs & Manufacturers](https://juhichavda.com/services/custom-erp-development/): Custom ERP development for Indian MSMEs and manufacturers: orders, inventory, production, dispatch and GST billing, built around how you work and linked to Tally.
-- [Digital Marketing Consultant in Ahmedabad (Not Another Agency)](https://juhichavda.com/services/digital-marketing-consultant-ahmedabad/): A digital marketing consultant in Ahmedabad for MSMEs and startups: SEO, AEO, website, Google Maps and WhatsApp follow-up planned and done by one person.
-- [Email Marketing & Newsletter Services for Indian SMEs](https://juhichavda.com/services/email-marketing-newsletters/): Email marketing and newsletter services for startups and MSMEs in India: inbox-ready setup (SPF, DKIM, DMARC), newsletters, automated sequences and reports.
-- [Services: AEO, SEO, Websites & Custom ERP](https://juhichavda.com/services/): AEO, SEO, international SEO, website development, custom ERP and WhatsApp automation for startups and MSMEs in India and worldwide.
-- [International SEO Services in India for Exporters & B2B Brands](https://juhichavda.com/services/international-seo/): International SEO for Indian exporters and B2B brands: country pages, hreflang and content that wins buyers in the UAE, UK, US and Europe.
-- [SEO Consultant in Ahmedabad: SEO, Local SEO & Google Maps](https://juhichavda.com/services/seo-consultant-ahmedabad/): SEO consultant in Ahmedabad for startups, MSMEs and local businesses. Technical SEO, local SEO, Google Business Profile and AI-ready content.
-- [SEO for Doctors & Clinics in Ahmedabad and India](https://juhichavda.com/services/seo-for-doctors-clinics/): SEO for doctors, dentists, physiotherapists and clinics in Ahmedabad and across India: Google Maps, reviews, treatment pages and AI search visibility.
-- [SEO for Manufacturers & Exporters in India (B2B Enquiries)](https://juhichavda.com/services/seo-for-manufacturers/): SEO and AEO for Indian manufacturers and exporters: product pages, international SEO and AI visibility that bring direct B2B enquiries, not just IndiaMART leads.
-- [SEO & Digital Marketing for Real Estate Developers in Gujarat](https://juhichavda.com/services/seo-for-real-estate-developers/): SEO and digital marketing for real estate developers in Ahmedabad and Gujarat: project pages, Google Maps, RERA-correct details and leads from buyers.
-- [SEO Services in Surat, Vadodara, Rajkot & Across Gujarat](https://juhichavda.com/services/seo-services-gujarat/): SEO and AEO services for businesses in Surat, Vadodara, Rajkot, Gandhinagar and across Gujarat, from an Ahmedabad-based consultant who knows local markets.
-- [Website Development in Ahmedabad: Fast, SEO & AEO-Ready Sites](https://juhichavda.com/services/website-development-ahmedabad/): Website design and development in Ahmedabad for startups and MSMEs. Fast, mobile-first, SEO and AEO-ready websites, e-commerce and landing pages.
-- [WhatsApp Automation & Custom Business Tools for Indian SMEs](https://juhichavda.com/services/whatsapp-automation-custom-tools/): WhatsApp automation, CRM set-up and custom tools for Indian businesses: lead follow-up, order updates, quote calculators, portals and AI assistants.
+- Bridal makeup (HD, airbrush, trial session, hairstyle, dupatta setting)
+- Party and engagement makeup, saree draping, hair setting
+- Facials, cleanups, de-tan, bleach and pre-bridal packages
+- Hair spa, haircut, colour, smoothening and blow dry
+- Threading and waxing, including Rica wax
+- Manicure, pedicure, gel polish and nail art
+- Bridal, Arabic and party mehndi
+- Beauty services at home in Ahmedabad
 
-## Tools
+## Main
 
-- [AI Crawler robots.txt Generator & Checker (Free, 2026)](https://juhichavda.com/tools/ai-crawler-robots-txt-generator/): Free robots.txt generator and checker for AI crawlers: GPTBot, OAI-SearchBot, ClaudeBot, Google-Extended and the new __usage_ai-training opt-out.
-- [Free AI Visibility Checker: Will ChatGPT Recommend You? (2026)](https://juhichavda.com/tools/ai-visibility-checker/): Free AI visibility checker. See if ChatGPT, Gemini, Perplexity and Google AI Overviews are likely to recommend your business, with a fix-list and test prompts.
-- [ChatGPT Ads Cost Calculator (India ₹ & USD): Budget, CPM, CPC](https://juhichavda.com/tools/chatgpt-ads-cost-calculator/): Free ChatGPT Ads cost calculator. Plan spend, impressions, clicks, cost per lead and ROAS in ₹ or $, with India's ₹725/day minimum built in.
-- [Email Deliverability Checker: SPF, DKIM & DMARC (Free)](https://juhichavda.com/tools/email-deliverability-checker/): Free email deliverability checker. Test SPF, DKIM, DMARC, MX and BIMI for your domain in seconds, with plain-English fixes for Gmail, Yahoo and Outlook.
-- [Email Subject Line Tester with Inbox Preview (Free)](https://juhichavda.com/tools/email-subject-line-tester/): Free email subject line tester. Score your subject and preview text, spot spam-style words, and see how it looks in a desktop and mobile inbox.
-- [Instagram Engagement Rate Calculator (Free): by Followers or Reach](https://juhichavda.com/tools/instagram-engagement-rate-calculator/): Free Instagram engagement rate calculator. Calculate engagement by followers or by reach using likes, comments, saves and shares, for one post or an average.
-- [Free llms.txt Generator: Create Your llms.txt File (2026)](https://juhichavda.com/tools/llms-txt-generator/): Free llms.txt generator. Create an llms.txt file for your website in seconds, then copy or download it. Includes what llms.txt does and where to upload it.
-- [ROAS Calculator with Break-even ROAS (Free, 2026)](https://juhichavda.com/tools/roas-calculator/): Free ROAS calculator: work out return on ad spend, break-even ROAS, target ROAS and profit after ads for Google, Meta or ChatGPT ads.
-- [Meta Description & Title Length Checker with Google Preview (2026)](https://juhichavda.com/tools/serp-snippet-checker/): Free title and meta description length checker with a live Google preview for desktop and mobile. See pixel width and whether your snippet gets cut off.
-
-## Guides, news & newsletter
-
-- [AEO & SEO News (November 2026): Google, ChatGPT & AI Search](https://juhichavda.com/news/): Daily plain-English AEO and SEO news for founders and marketers: Google updates, ChatGPT and AI search changes, each with what to do about it.
-- [AEO Questions Answered: Is SEO Dead? Does llms.txt Work? (2026)](https://juhichavda.com/guides/aeo-questions-answered/): Straight answers to the AI search questions people ask on X: is AEO just SEO, is SEO dead, why ChatGPT picks a competitor, llms.txt, schema and ads.
-- [How to Get Your Business on ChatGPT (2026): SEO vs AEO + 9 Steps](https://juhichavda.com/guides/how-to-get-your-business-on-chatgpt/): How to get your business recommended by ChatGPT, Gemini and Google AI Mode in 2026. SEO vs AEO vs GEO explained, 9 practical steps, mistakes to avoid and FAQs.
-- [Guides: AEO, SEO and ERP for Small Businesses (2026)](https://juhichavda.com/guides/): Plain-English guides for founders and MSMEs: getting your business on ChatGPT, AEO questions answered, and choosing between Tally and an ERP.
-- [Tally vs ERP for MSMEs: Zoho, ERPNext or Custom ERP? (2026 Guide)](https://juhichavda.com/guides/tally-vs-erp-for-msme/): Should your business move from Tally to Zoho, ERPNext, Odoo or a custom ERP? Signs you've outgrown Tally, a plain comparison and how to choose.
-- [Why Are My Emails Going to Spam? Gmail & Outlook Rules (2026)](https://juhichavda.com/guides/why-emails-go-to-spam/): Why emails go to spam in Gmail, Yahoo and Outlook, and how to fix it: SPF, DKIM, DMARC, bulk sender rules, list hygiene and content, explained simply.
-- [The Answer: Weekly AEO & SEO Newsletter for Small Businesses](https://juhichavda.com/newsletter/): The Answer is a free weekly email by Juhi Chavda: three search and AI changes that matter to small businesses, and one fix you can make in ten minutes.
+- [Home](https://juhichavda.com/): services, bridal studio, home service, lookbook, FAQ and booking
